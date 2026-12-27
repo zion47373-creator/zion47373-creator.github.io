@@ -1,9 +1,8 @@
-
 [{
   "relation": ["delegate_permission/common.handle_all_urls"],
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.zion47373_creator.twa",
-    "sha256_cert_fingerprints": ["7D:D9:6F:B5:CF:DA:D4:34:35:82:66:CF:D7:BF:9F:78:40:BD:82:8F:FE:87:A1:89:5C:12:C2:75:A5:CD:C4:C6"]
+    "sha256_cert_fingerprints": ["CD:49:90:70:14:B0:0E:CC:88:34:0F:AC:E3:45:DC:7D:54:4D:4F:27:74:86:39:1E:21:59:EC:5C:96:00:10:65"]
   }
 }]
